@@ -1,0 +1,30 @@
+variant                         net PnL $  trades  maxDD %   half1 $   half2 $
+TP50 base                          5.4244       4     0.22    0.0000    5.4244
+TP50 gap 8                         5.4244       4     0.22    0.0000    5.4244
+TP50 gap 12                        0.8991       4     0.36    0.0000    0.8991
+TP50 trail 125                     5.4244       4     0.22    0.0000    5.4244
+TP50 trail 200                     5.4244       4     0.22    0.0000    5.4244
+TP50 trail 250                     5.4244       4     0.22    0.0000    5.4244
+TP50 size 40                       4.5456       4     0.17    0.0000    4.5456
+TP50 size 60                       6.1985       4     0.26    0.0000    6.1985
+TP50 size 75                       7.1667       4     0.32    0.0000    7.1667
+TP50 cd 300                        5.4244       4     0.22    0.0000    5.4244
+TP50 cd 180                        1.1611       4     0.26    0.0000    1.1611
+TP50 max_entries 3                 5.4244       4     0.22    0.0000    5.4244
+TP 40                              3.2772       4     0.13    0.0000    3.2772
+TP 60                              5.4244       4     0.22    0.0000    5.4244
+TP 75                              4.1425       4     0.26    0.0000    4.1425
+TP 50 + size 60                    6.1985       4     0.26    0.0000    6.1985
+TP 50 + gap 8 + size 60            6.1985       4     0.26    0.0000    6.1985
+positive variants: 17 of 17
+
+== trade log: TP50 base ==
+  fill seq  794 buy  qty   850452 price 5876872468 notional  500000000 fee 200000 cash 500.0000
+  fill seq  831 sell qty   850452 price 5906375391 notional  502107952 fee 200924 cash 1002.1080
+  fill seq 1228 buy  qty   829878 price 6035265589 notional  501053976 fee 200422 cash 501.0540
+  fill seq 1241 sell qty   829878 price 6080077793 notional  504370450 fee 201829 cash 1005.4244
+  => pnl 5.4244 trades 4 maxDD 0.22% half1 0.0000 half2 5.4244
+
+== reversed-window stress (bars time-reversed, o/c swapped) ==
+TP50 base              reversed pnl   -1.0028 trades 4 maxDD 0.30%
+TP50 size 60           reversed pnl   -1.4974 trades 4 maxDD 0.38%

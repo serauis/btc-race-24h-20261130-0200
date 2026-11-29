@@ -1,0 +1,7 @@
+TP50 size 100                pnl   8.2615 trades 4 maxDD 0.43% half1 0.0000 half2 8.2615 fees 1.6058
+TP50 size 85                 pnl   7.6822 trades 4 maxDD 0.37% half1 0.0000 half2 7.6822 fees 1.3652
+TP50 trail 100               pnl   5.4244 trades 4 maxDD 0.22% half1 0.0000 half2 5.4244 fees 0.8032
+TP50 trail 100 size 60       pnl   6.1985 trades 4 maxDD 0.26% half1 0.0000 half2 6.1985 fees 0.9638
+TP50 gap8 size75             pnl   7.1667 trades 4 maxDD 0.32% half1 0.0000 half2 7.1667 fees 1.2047
+TP50 TP60 size60             pnl   6.1985 trades 4 maxDD 0.26% half1 0.0000 half2 6.1985 fees 0.9638
+TP50 TP60 size75 trail100    pnl   7.1667 trades 4 maxDD 0.32% half1 0.0000 half2 7.1667 fees 1.2047
