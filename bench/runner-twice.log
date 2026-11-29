@@ -1,0 +1,7 @@
+run 1: pnl 6.198481 USD  trades 4  maxDD 0.2593%  half1 0.0000  half2 6.1985  fees 0.9638  rejected []
+run 1 action-log sha256: 97aa853e3619bc67ba109c555297853e45f948a0c999100802884171da95851f
+run 1 pnl_units: 6198481
+run 2 action-log sha256: 97aa853e3619bc67ba109c555297853e45f948a0c999100802884171da95851f
+run 2 pnl_units: 6198481
+DETERMINISM: PASS - byte-identical action logs
+PNL MATCH: PASS
